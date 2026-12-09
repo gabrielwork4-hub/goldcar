@@ -2052,6 +2052,28 @@
                 margin-bottom: 18px;
             }
         }
+    
+        /* CRO 09/12/2026 — WhatsApp: hero, serviços, CTAs pós-confiança, mobile */
+        .hero-offer { font-size: 1.05rem; font-weight: 700; color: var(--gold); margin: 18px 0 12px; text-align: center; }
+        .hero-microcopy { font-size: 0.9rem; color: var(--gray); margin: 14px 0 0; text-align: center; }
+        .hero-footnote { font-size: 0.8rem; color: var(--gray); margin: 8px 0 0; text-align: center; }
+        .hero-unidades-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+        .hero-unidades-link:hover { color: var(--gold); }
+        .service-text { display: flex; flex-direction: column; gap: 4px; }
+        .service-wa { font-weight: 700; }
+        .service-blog-link { font-size: 0.8rem; color: var(--gray); text-decoration: underline; text-underline-offset: 3px; }
+        .service-blog-link:hover { color: var(--gold); }
+        .wa-cta-block { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 40px 5% 8px; text-align: center; }
+        .wa-cta-block .btn { display: inline-flex; align-items: center; gap: 10px; }
+        .faq-wa-cta { padding-top: 8px; }
+        .contato-wa { text-align: center; margin: 0 0 24px; color: var(--gray); }
+        .contato-wa a { color: var(--gold); font-weight: 700; }
+        .contato-wa-cta { display: flex; justify-content: center; padding: 28px 0 8px; }
+        .footer-wa-cta { display: flex; justify-content: center; padding: 0 5% 28px; }
+        @media (max-width: 600px) {
+            .float-wpp { bottom: 16px; right: 16px; width: 52px; height: 52px; }
+            .hero-offer { font-size: 0.98rem; }
+        }
     </style>
     <!-- Local SEO Schema -->
     <script type="application/ld+json">
@@ -2418,7 +2440,7 @@
     <!-- End Google Tag Manager (noscript) -->
 
     <!-- Floating WhatsApp -->
-    <a href="https://wa.me/5511963970171" target="_blank" class="float-wpp" aria-label="Fale conosco no WhatsApp">
+    <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Gold%20Car%20e%20quero%20falar%20com%20um%20especialista." target="_blank" rel="noopener" class="float-wpp" data-whatsapp-position="flutuante" aria-label="Fale conosco no WhatsApp">
         <span class="whatsapp-icon" aria-hidden="true">
             <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.003 0C7.17 0 .008 7.162.008 15.996c0 2.822.737 5.564 2.135 7.984L0 32l8.222-2.099a15.913 15.913 0 0 0 7.781 1.984h.007c8.832 0 15.997-7.162 16-15.996A15.96 15.96 0 0 0 27.34 4.685 15.86 15.86 0 0 0 16.003 0Zm9.34 22.823c-.396 1.117-2.34 2.137-3.247 2.272-.829.124-1.879.176-3.034-.193-.7-.224-1.598-.523-2.748-1.022-4.836-2.094-7.99-7-8.232-7.323-.241-.323-1.974-2.625-1.974-5.007 0-2.382 1.243-3.553 1.685-4.041.442-.487.964-.609 1.286-.609.323 0 .645.003.927.017.297.014.696-.114 1.089.832.404.965 1.371 3.348 1.491 3.59.121.243.201.527.04.85-.16.323-.241.526-.482.81l-.724.853c-.241.243-.493.508-.211.991.281.484 1.252 2.063 2.689 3.341 1.847 1.642 3.404 2.151 3.886 2.394.482.243.764.202 1.046-.122.281-.323 1.207-1.41 1.529-1.894.323-.484.645-.404 1.087-.243.443.162 2.825 1.331 3.308 1.572.482.243.804.364.924.567.122.202.122 1.171-.275 2.288Z"/></svg>
         </span>
@@ -2441,7 +2463,7 @@
             </ul>
 
             <div style="display: flex; align-items: center; gap: 12px;">
-                <a href="https://wa.me/5511963970171" class="nav-cta" aria-label="Agendar Revisão pelo WhatsApp">Agendar Revisão</a>
+                <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20revis%C3%A3o%20para%20meu%20carro.%20Pode%20me%20passar%20os%20hor%C3%A1rios%3F" class="nav-cta" data-whatsapp-position="header" aria-label="Agendar pelo WhatsApp">Agendar pelo WhatsApp</a>
                 <button class="nav-toggle" type="button" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="primary-nav">
                     <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <line x1="4" y1="7" x2="20" y2="7"/>
@@ -2463,13 +2485,16 @@
         <div class="hero-overlay"></div>
         <canvas id="hero-canvas"></canvas>
         <div class="hero-content">
-            <div class="badge">⭐ 5.0 Estrelas no Google</div>
+            <div class="badge">⭐ 5.0 no Google · 60+ avaliações</div>
             <h1 class="hero-title">Gold Car Mecânica: Oficina Mecânica de Excelência em São Paulo</h1>
-            <p class="hero-subtitle">Duas unidades em São Paulo: Vila Lageado e Rio Pequeno.</br> Atendendo Butantã, Pinheiros, Jaguaré, Osasco e região. Veículos nacionais, importados e elétricos com diagnóstico digital avançado.</p>
+            <p class="hero-offer">Diagnóstico gratuito* · Até 10x no cartão · Leva &amp; Traz sem custo na cobertura</p>
+            <p class="hero-subtitle"><a href="/unidades/" class="hero-unidades-link">Duas unidades em São Paulo: Vila Lageado e Rio Pequeno →</a></br> Atendendo Butantã, Pinheiros, Jaguaré, Osasco e região. Veículos nacionais, importados e elétricos com diagnóstico digital avançado.</p>
             <div class="cta-group">
-                <a href="https://wa.me/5511963970171" class="btn btn-primary">Fazer Orçamento</a>
+                <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Vim%20pelo%20site%20da%20Gold%20Car%20e%20quero%20agendar%20um%20diagn%C3%B3stico%20para%20meu%20carro." target="_blank" rel="noopener" class="btn btn-primary" data-whatsapp-position="hero" aria-label="Chamar no WhatsApp para agendar um diagnóstico">Chamar no WhatsApp</a>
                 <a href="#servicos" class="btn btn-outline">Ver Serviços</a>
             </div>
+            <p class="hero-microcopy">Resposta em minutos no horário comercial · Seg–Sex 9h–18h</p>
+            <p class="hero-footnote">*Diagnóstico gratuito quando o reparo é feito conosco.</p>
         </div>
     </section>
 
@@ -2693,7 +2718,7 @@
                                 <svg class="hex-bg" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 93,25 93,75 50,95 7,75 7,25" /></svg>
                                 <svg class="icon-inner" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
                             </div>
-                            <div class="service-text"><a href="/blog/manutencao-preventiva">Mecânica Geral</a></div>
+                            <div class="service-text"><a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Preciso%20de%20mec%C3%A2nica%20geral%20para%20meu%20carro.%20Pode%20me%20ajudar%20com%20um%20diagn%C3%B3stico%3F" target="_blank" rel="noopener" class="service-wa" data-whatsapp-position="servico-mecanica-geral" aria-label="Mecânica Geral — chamar no WhatsApp">Mecânica Geral</a><a href="/blog/manutencao-preventiva" class="service-blog-link">Ler no blog →</a></div>
                         </div>
 
                         <div class="service-item">
@@ -2701,7 +2726,7 @@
                                 <svg class="hex-bg" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 93,25 93,75 50,95 7,75 7,25" /></svg>
                                 <svg class="icon-inner" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l3-3h12l3 3v8l-3 3H6l-3-3V9z"/><path d="M9 6V3M15 6V3"/><path d="M6 12h12"/></svg>
                             </div>
-                            <div class="service-text"><a href="/blog/motor-superaquecendo">Motor</a></div>
+                            <div class="service-text"><a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Meu%20carro%20est%C3%A1%20com%20problema%20no%20motor.%20Quero%20um%20diagn%C3%B3stico." target="_blank" rel="noopener" class="service-wa" data-whatsapp-position="servico-motor" aria-label="Motor — chamar no WhatsApp">Motor</a><a href="/blog/motor-superaquecendo" class="service-blog-link">Ler no blog →</a></div>
                         </div>
 
                         <div class="service-item">
@@ -2709,7 +2734,7 @@
                                 <svg class="hex-bg" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 93,25 93,75 50,95 7,75 7,25" /></svg>
                                 <svg class="icon-inner" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
                             </div>
-                            <div class="service-text"><a href="/blog/bateria-do-carro">Auto Elétrica</a></div>
+                            <div class="service-text"><a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Meu%20carro%20est%C3%A1%20com%20problema%20na%20parte%20el%C3%A9trica.%20Quero%20um%20diagn%C3%B3stico." target="_blank" rel="noopener" class="service-wa" data-whatsapp-position="servico-auto-eletrica" aria-label="Auto Elétrica — chamar no WhatsApp">Auto Elétrica</a><a href="/blog/bateria-do-carro" class="service-blog-link">Ler no blog →</a></div>
                         </div>
 
                         <div class="service-item">
@@ -2717,7 +2742,7 @@
                                 <svg class="hex-bg" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 93,25 93,75 50,95 7,75 7,25" /></svg>
                                 <svg class="icon-inner" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
                             </div>
-                            <div class="service-text"><a href="/blog/injecao-eletronica">Injeção Eletrônica</a></div>
+                            <div class="service-text"><a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20da%20inje%C3%A7%C3%A3o%20eletr%C3%B4nica%20do%20meu%20carro." target="_blank" rel="noopener" class="service-wa" data-whatsapp-position="servico-injecao-eletronica" aria-label="Injeção Eletrônica — chamar no WhatsApp">Injeção Eletrônica</a><a href="/blog/injecao-eletronica" class="service-blog-link">Ler no blog →</a></div>
                         </div>
 
                         <div class="service-item">
@@ -2725,7 +2750,7 @@
                                 <svg class="hex-bg" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 93,25 93,75 50,95 7,75 7,25" /></svg>
                                 <svg class="icon-inner" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><path d="M8 21h8M12 17v4"/><path d="M6 10l3-3 4 4 5-5"/></svg>
                             </div>
-                            <div class="service-text"><a href="/blog/diagnostico-automotivo">Diagnóstico Computadorizado</a></div>
+                            <div class="service-text"><a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20agendar%20um%20diagn%C3%B3stico%20computadorizado%20para%20meu%20carro." target="_blank" rel="noopener" class="service-wa" data-whatsapp-position="servico-diagnostico" aria-label="Diagnóstico Computadorizado — chamar no WhatsApp">Diagnóstico Computadorizado</a><a href="/blog/diagnostico-automotivo" class="service-blog-link">Ler no blog →</a></div>
                         </div>
 
                         <div class="service-item">
@@ -2733,7 +2758,7 @@
                                 <svg class="hex-bg" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 93,25 93,75 50,95 7,75 7,25" /></svg>
                                 <svg class="icon-inner" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M22 12h-2M4 12H2M19.07 4.93l-1.41 1.41M6.34 17.66l-1.41 1.41M19.07 19.07l-1.41-1.41M6.34 6.34L4.93 4.93"/></svg>
                             </div>
-                            <div class="service-text"><a href="/blog/sistema-de-freios">Suspensão e Freios</a></div>
+                            <div class="service-text"><a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Preciso%20de%20uma%20avalia%C3%A7%C3%A3o%20da%20suspens%C3%A3o%20e%20dos%20freios%20do%20meu%20carro." target="_blank" rel="noopener" class="service-wa" data-whatsapp-position="servico-suspensao-freios" aria-label="Suspensão e Freios — chamar no WhatsApp">Suspensão e Freios</a><a href="/blog/sistema-de-freios" class="service-blog-link">Ler no blog →</a></div>
                         </div>
 
                         <div class="service-item">
@@ -2741,7 +2766,7 @@
                                 <svg class="hex-bg" viewBox="0 0 100 100" aria-hidden="true"><polygon points="50,5 93,25 93,75 50,95 7,75 7,25" /></svg>
                                 <svg class="icon-inner" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1" ry="1"/><path d="M9 14h6M9 18h6M9 10h.01"/></svg>
                             </div>
-                            <div class="service-text"><a href="/blog/revisao-do-carro">Revisão Preventiva</a></div>
+                            <div class="service-text"><a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20agendar%20uma%20revis%C3%A3o%20preventiva.%20Quais%20hor%C3%A1rios%20t%C3%AAm%3F" target="_blank" rel="noopener" class="service-wa" data-whatsapp-position="servico-revisao-preventiva" aria-label="Revisão Preventiva — chamar no WhatsApp">Revisão Preventiva</a><a href="/blog/revisao-do-carro" class="service-blog-link">Ler no blog →</a></div>
                         </div>
 
                         <div class="service-item">
@@ -2763,7 +2788,7 @@
         </div>
 
         <div class="servicos-cta">
-            <a href="https://wa.me/5511963970171" class="btn btn-primary btn-servicos-wa" aria-label="Fale com especialista no WhatsApp da Gold Car Mecânica">
+            <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Vi%20os%20servi%C3%A7os%20da%20Gold%20Car%20e%20quero%20falar%20com%20um%20especialista." target="_blank" rel="noopener" class="btn btn-primary btn-servicos-wa" data-whatsapp-position="servicos" aria-label="Fale com especialista no WhatsApp da Gold Car Mecânica">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.688 5.949L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                 Fale com especialista
             </a>
@@ -3009,6 +3034,11 @@
                 </svg>
             </a>
         </div>
+
+        <div class="wa-cta-block">
+            <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Vi%20as%20avalia%C3%A7%C3%B5es%205.0%20no%20Google%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener" class="btn btn-primary" data-whatsapp-position="depoimentos" aria-label="Chamar no WhatsApp após ver as avaliações">Chamar no WhatsApp</a>
+            <p class="hero-microcopy">Orçamento aprovado antes do reparo · Fotos e vídeos em tempo real</p>
+        </div>
     </section>
 
     <section id="faq">
@@ -3029,7 +3059,7 @@
                     <span class="faq-icon" aria-hidden="true"></span>
                 </summary>
                 <div class="faq-answer-wrapper">
-                    O diagnóstico computadorizado é <strong>gratuito quando o reparo é feito conosco</strong>. Você só paga pelo serviço executado, sem surpresas. Se preferir não realizar o reparo, cobramos apenas a inspeção técnica — e em vários casos, como em <em>check-ups</em> rápidos, nem isso é cobrado.
+                    O diagnóstico computadorizado é <strong>gratuito quando o reparo é feito conosco</strong>. Você só paga pelo serviço executado, sem surpresas. Se preferir não realizar o reparo, cobramos apenas a inspeção técnica — e em vários casos, como em <em>check-ups</em> rápidos, nem isso é cobrado. <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20saber%20mais%20sobre%20o%20diagn%C3%B3stico%20gratuito%20da%20Gold%20Car." target="_blank" rel="noopener" data-whatsapp-position="faq-diagnostico">Quero saber mais no WhatsApp →</a>
                 </div>
             </details>
 
@@ -3049,7 +3079,7 @@
                     <span class="faq-icon" aria-hidden="true"></span>
                 </summary>
                 <div class="faq-answer-wrapper">
-                    Após o agendamento pelo WhatsApp, combinamos o melhor horário para <strong>buscar o seu veículo</strong> em casa ou no trabalho. Durante o serviço você acompanha cada etapa por fotos e vídeos. Quando estiver pronto, devolvemos no mesmo endereço — sem custo adicional para os bairros da nossa área de cobertura.
+                    Após o agendamento pelo WhatsApp, combinamos o melhor horário para <strong>buscar o seu veículo</strong> em casa ou no trabalho. Durante o serviço você acompanha cada etapa por fotos e vídeos. Quando estiver pronto, devolvemos no mesmo endereço — sem custo adicional para os bairros da nossa área de cobertura. <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20saber%20se%20meu%20bairro%20est%C3%A1%20na%20cobertura%20do%20Leva%20e%20Traz." target="_blank" rel="noopener" data-whatsapp-position="faq-leva-e-traz">Confirmar minha cobertura no WhatsApp →</a>
                 </div>
             </details>
 
@@ -3059,7 +3089,7 @@
                     <span class="faq-icon" aria-hidden="true"></span>
                 </summary>
                 <div class="faq-answer-wrapper">
-                    Temos <strong>duas unidades</strong>: Av. Corifeu de Azevedo Marques, 2875, em Vila Lageado, e R. Profa. Ana Maria Lélis da Silva, 166, no Rio Pequeno. O sistema Leva &amp; Traz cobre Rio Pequeno, Jardim Bonfiglioli, Jardim Ester, Raposo Tavares, Butantã, Cidade Universitária, Vila Indiana, Pinheiros, Jaguaré, Parque Continental, Presidente Altino e Osasco. <a href="https://wa.me/5511963970171">Para outras regiões, fale conosco no WhatsApp</a>.
+                    Temos <strong>duas unidades</strong>: Av. Corifeu de Azevedo Marques, 2875, em Vila Lageado, e R. Profa. Ana Maria Lélis da Silva, 166, no Rio Pequeno. O sistema Leva &amp; Traz cobre Rio Pequeno, Jardim Bonfiglioli, Jardim Ester, Raposo Tavares, Butantã, Cidade Universitária, Vila Indiana, Pinheiros, Jaguaré, Parque Continental, Presidente Altino e Osasco. <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20confirmar%20a%20unidade%20mais%20perto%20de%20mim." target="_blank" rel="noopener" data-whatsapp-position="faq-bairros">Para outras regiões, fale conosco no WhatsApp</a>.
                 </div>
             </details>
 
@@ -3069,7 +3099,7 @@
                     <span class="faq-icon" aria-hidden="true"></span>
                 </summary>
                 <div class="faq-answer-wrapper">
-                    Aceitamos <strong>dinheiro, Pix, cartões de débito e crédito</strong>. No crédito parcelamos em <strong>até 10x</strong> sem que o cuidado com o seu carro pese no orçamento.
+                    Aceitamos <strong>dinheiro, Pix, cartões de débito e crédito</strong>. No crédito parcelamos em <strong>até 10x</strong> sem que o cuidado com o seu carro pese no orçamento. <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20fazer%20um%20or%C3%A7amento%20parcelado%20em%20at%C3%A9%2010x." target="_blank" rel="noopener" data-whatsapp-position="faq-pagamento">Pedir um orçamento parcelado no WhatsApp →</a>
                 </div>
             </details>
 
@@ -3094,6 +3124,10 @@
             </details>
 
         </div>
+
+        <div class="wa-cta-block faq-wa-cta">
+            <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Tenho%20uma%20d%C3%BAvida%20e%20quero%20agendar%20pelo%20WhatsApp." target="_blank" rel="noopener" class="btn btn-primary" data-whatsapp-position="faq" aria-label="Tirar minha dúvida no WhatsApp">Tirar minha dúvida no WhatsApp</a>
+        </div>
     </section>
 
     <section id="transparencia">
@@ -3104,6 +3138,10 @@
         <div class="gallery">
             <img src="fotos/IMG_7786.webp" alt="Equipe Gold Car Mecânica" class="gallery-img" loading="lazy" decoding="async" width="281" height="500">
         </div>
+
+        <div class="wa-cta-block">
+            <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Quero%20entender%20o%20que%20meu%20carro%20precisa%20e%20receber%20um%20or%C3%A7amento%20transparente." target="_blank" rel="noopener" class="btn btn-primary" data-whatsapp-position="transparencia" aria-label="Falar com um especialista no WhatsApp">Falar com um especialista</a>
+        </div>
     </section>
 
     <section id="contato">
@@ -3111,6 +3149,7 @@
             <div class="contato-header">
                 <h2>Contato</h2>
                 <p>Envie seu formulário e nossa equipe responderá em breve.</p>
+                <p class="contato-wa">Prefere WhatsApp? <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Prefiro%20resolver%20pelo%20WhatsApp%20em%20vez%20do%20formul%C3%A1rio." target="_blank" rel="noopener" data-whatsapp-position="contato">Chamar agora →</a> Resposta em minutos no horário comercial.</p>
             </div>
 
             <form class="contato-form" id="contato-form" novalidate>
@@ -3154,6 +3193,10 @@
                 <button type="submit" class="contato-submit" id="contato-submit">Enviar mensagem</button>
                 <p class="contato-status" id="contato-status" role="status" aria-live="polite"></p>
             </form>
+
+            <div class="contato-wa-cta">
+                <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Prefiro%20resolver%20pelo%20WhatsApp%20em%20vez%20do%20formul%C3%A1rio." target="_blank" rel="noopener" class="btn btn-primary" data-whatsapp-position="contato-form" aria-label="Prefere WhatsApp? Chamar agora">Prefere WhatsApp? Chamar agora</a>
+            </div>
         </div>
     </section>
 
@@ -3197,7 +3240,7 @@
                         <span class="footer-ico" aria-hidden="true">
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
                         </span>
-                        <a href="https://wa.me/5511963970171">(11) 96397-0171</a>
+                        <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Vim%20pelo%20rodap%C3%A9%20do%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" data-whatsapp-position="rodape">(11) 96397-0171</a>
                     </li>
                     <li>
                         <span class="footer-ico" aria-hidden="true">
@@ -3219,6 +3262,9 @@
                     </li>
                 </ul>
             </div>
+        </div>
+        <div class="footer-wa-cta">
+            <a href="https://wa.me/5511963970171?text=Ol%C3%A1%21%20Vim%20pelo%20rodap%C3%A9%20do%20site%20e%20quero%20agendar%20um%20hor%C3%A1rio." target="_blank" rel="noopener" class="btn btn-primary" data-whatsapp-position="rodape" aria-label="Chamar no WhatsApp — rodapé">WhatsApp (11) 96397-0171</a>
         </div>
         <div class="copyright">
             <p>&copy; 2026 Gold Car Mecânica &amp; Auto Elétrica. Todos os direitos reservados. · <a href="/politica-privacidade">Política de Privacidade</a></p>
@@ -3638,7 +3684,8 @@
                     window.dataLayer.push({
                         event: 'whatsapp_click',
                         click_label: label.substring(0, 80),
-                        click_location: link.className || 'inline'
+                        click_location: link.getAttribute('data-whatsapp-position') || link.className || 'inline',
+                        whatsapp_position: link.getAttribute('data-whatsapp-position') || 'inline'
                     });
                 });
             });
