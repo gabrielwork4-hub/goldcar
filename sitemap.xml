@@ -77,6 +77,16 @@
             <image:title>Diagnóstico eletrônico com scanner na Gold Car Mecânica</image:title>
         </image:image>
     </url>
+    <url>
+        <loc>https://www.goldcaroficina.com.br/servicos/diagnostico-injecao-eletronica/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+        <image:image>
+            <image:loc>https://www.goldcaroficina.com.br/fotos/IMG_3862.webp</image:loc>
+            <image:title>Diagnóstico eletrônico com scanner na Gold Car Mecânica</image:title>
+        </image:image>
+    </url>
 
     <url>
         <loc>https://www.goldcaroficina.com.br/servicos/troca-de-oleo/</loc>
